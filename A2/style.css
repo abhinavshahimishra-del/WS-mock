@@ -1,0 +1,96 @@
+  * {
+            padding: 0;
+            margin: 0;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            place-items: center;
+            place-content: center;
+        }
+
+        body {
+            background: #fafafa;
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.1) 1px, transparent 1px), linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            width: 250px;
+            height: 400px;
+            display: flex;
+            padding: 20px;
+            cursor: pointer;
+            overflow: hidden;
+            border-radius: 20px;
+            align-items: end;
+        }
+
+        .card:nth-child(1) {
+            background: url("./assets/jupilu-classic-10119091.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            transition: background-position 1s ease , background-repeat 1s ease, filter 0.2s ease ,transform 0.5s ease;
+        
+        }
+
+        .card:nth-child(2) {
+            background: url("./assets/soultrain-sunset-8214498.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            transition: background-position 1s ease , background-repeat 1s ease, filter 0.2s ease, transform 0.5s ease;
+        }
+
+        .card:nth-child(3) {
+            background: url("./assets/wal_172619-blossoms-6991112.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            transition: background-position 1s ease , background-repeat 1s ease, filter 0.2s ease, transform 0.5s ease;
+        }
+
+        .container:has(.card:nth-child(1):hover) .card:not(:nth-child(1)){
+            filter: blur(5px);
+             transform: scale(0.9);
+        }
+
+        .container:has(.card:nth-child(2):hover) .card:not(:nth-child(2)){
+            filter: blur(5px);
+             transform: scale(0.9);
+        }        
+        
+        .container:has(.card:nth-child(3):hover) .card:not(:nth-child(3)){
+            filter: blur(5px);
+             transform: scale(0.9);
+        }
+
+        .card:nth-child(1):hover{
+            background-position: 100%;
+            background-repeat: no-repeat;
+        }
+
+        .card:nth-child(2):hover{
+            background-position: 100%;
+            background-repeat: no-repeat;
+        }
+
+        .card:nth-child(3):hover{
+            background-position: 100%;
+            background-repeat: no-repeat;
+        }
+
+        .card-content {
+            color: #fff;
+            font-family: system-ui, sans-serif;
+        }
+
+        .card-content span {
+            color: #dddddd;
+        }
